@@ -1,2 +1,0 @@
-# Region B: 1,005 patches from 14 plots, withheld from all training and tuning.
-# Patch identifiers are withheld with the imagery; see README for the evidence record.
